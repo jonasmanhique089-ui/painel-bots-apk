@@ -1,0 +1,7 @@
+{
+  "appId": "com.painel.bots",
+  "appName": "Painel de Bots",
+  "webDir": "www",
+  "server": { "cleartext": true, "allowNavigation": ["localhost", "127.0.0.1"] },
+  "android": { "allowMixedContent": true }
+}
